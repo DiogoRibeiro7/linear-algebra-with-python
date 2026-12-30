@@ -966,7 +966,7 @@ __metadata:
     d3: "npm:^7.9.0"
     mathjs: "npm:^15.2.0"
     numeric: "npm:^1.2.6"
-    plotly.js-dist-min: "npm:^4.1.2"
+    plotly.js-dist-min: "npm:^4.4.0"
     typescript: "npm:^6.0.3"
     vitest: "npm:^4.1.10"
   languageName: unknown
@@ -1091,10 +1091,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"plotly.js-dist-min@npm:^4.1.2":
-  version: 4.1.2
-  resolution: "plotly.js-dist-min@npm:4.1.2"
-  checksum: 10c0/23f0c3e7900e9cef5dc49b13b4c10d423ef30ec52a9fcc8e01ae8ba21d979a59a7d64b27513ff2c7b0f3893fa62405894daf68c5566130763cf116ea938085b9
+"plotly.js-dist-min@npm:^4.4.0":
+  version: 4.4.0
+  resolution: "plotly.js-dist-min@npm:4.4.0"
+  checksum: 10c0/ff1c1375c37a029c8432017d49e630f6201ad91d1db51e644bfb84a38f1da2b9f5a46b3500a70d711243b26d5df27ab16887ce411b589764de73772740acf59e
   languageName: node
   linkType: hard
 
